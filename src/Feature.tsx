@@ -98,7 +98,7 @@ function Body({ room, config }: { room: YRoom; config: MeshConfig }) {
   useEffect(() => {
     if (card.name.trim()) cards.set(room.peerId, card);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [card.name, card.email, card.phone, card.url, card.org, card.title]);
+  }, [card.name, card.email, card.phone, card.url, card.org, card.title, room.peerId]);
 
   const myPayload = makeScanPayload(room.roomId, room.peerId, encodeCard(card).slice(0, 800));
 
